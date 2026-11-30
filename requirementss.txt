@@ -1,0 +1,10 @@
+streamlit>=1.39
+numpy
+pandas
+matplotlib
+scipy
+librosa
+soundfile
+scikit-learn
+imbalanced-learn
+joblib
